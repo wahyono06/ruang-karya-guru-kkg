@@ -1760,7 +1760,7 @@
 
         async function logoutUser() {
             await logTeacherActivity('Keluar dari akun');
-            await updateMyOnlinePresence(false);
+            await updateMyOnlinePresence(true);
             stopOnlineHeartbeat();
             if (window.fbAuth && window.fbTools) {
                 await window.fbTools.signOut(window.fbAuth);
