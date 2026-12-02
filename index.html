@@ -3742,8 +3742,8 @@ Topik Utama       : ${topik}
                                 ${activeTeachers.map(t => {
                                     const isOnline = t.lastActiveAt && (now - t.lastActiveAt) < 180000;
                                     const lastSeenText = isOnline
-                                        ? 'Sedang Online'
-                                        : (t.lastActiveAt ? `Aktif ${formatTimeShort(t.lastActiveAt)}` : 'Offline');
+       ? 'Sedang Online'
+       : (t.lastActiveAt ? `Aktif ${formatTimeShort(t.lastActiveAt)}, ${new Date(t.lastActiveAt).toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' })}` : 'Offline');
                                     return `
                                         <div class="p-3.5 rounded-2xl border ${isOnline ? 'border-emerald-200 bg-emerald-50/20' : 'border-slate-200'} flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                                             <div class="flex items-start gap-3 min-w-0">
