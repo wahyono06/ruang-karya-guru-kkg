@@ -118,6 +118,18 @@
         .batik-sidomukti {
             background-image: var(--bg-pattern-sidomukti, url("data:image/svg+xml,%3Csvg width='84' height='84' viewBox='0 0 84 84' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23B45309' stroke-opacity='0.065' stroke-width='1.2'%3E%3Cpath d='M42 4 L80 42 L42 80 L4 42 Z'/%3E%3Cpath d='M42 16 L68 42 L42 68 L16 42 Z'/%3E%3Ccircle cx='42' cy='42' r='7'/%3E%3Cpath d='M42 26 V32 M42 52 V58 M26 42 H32 M52 42 H58'/%3E%3Ccircle cx='0' cy='42' r='6'/%3E%3Ccircle cx='84' cy='42' r='6'/%3E%3Ccircle cx='42' cy='0' r='6'/%3E%3Ccircle cx='42' cy='84' r='6'/%3E%3C/g%3E%3C/svg%3E"));
         }
+        .batik-parang {
+            background-image: var(--bg-pattern-parang, url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%230284C7' stroke-opacity='0.055' stroke-width='1.2'%3E%3Cpath d='M-10 20 Q 10 5, 30 20 T 70 20 T 110 20'/%3E%3Cpath d='M-10 40 Q 10 25, 30 40 T 70 40 T 110 40'/%3E%3Cpath d='M-10 60 Q 10 45, 30 60 T 70 60 T 110 60'/%3E%3Cpath d='M-10 80 Q 10 65, 30 80 T 70 80 T 110 80'/%3E%3Ccircle cx='20' cy='30' r='2'/%3E%3Ccircle cx='60' cy='50' r='2'/%3E%3C/g%3E%3C/svg%3E"));
+        }
+        .batik-truntum {
+            background-image: var(--bg-pattern-truntum, url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%230D9488' stroke-opacity='0.055' stroke-width='1.1'%3E%3Cpath d='M32 14 L35 28 L49 32 L35 36 L32 50 L29 36 L15 32 L29 28 Z'/%3E%3Cpath d='M22 22 L29 29 M42 22 L35 29 M22 42 L29 35 M42 42 L35 35'/%3E%3Ccircle cx='32' cy='32' r='3'/%3E%3Ccircle cx='0' cy='0' r='5'/%3E%3Ccircle cx='64' cy='0' r='5'/%3E%3Ccircle cx='0' cy='64' r='5'/%3E%3Ccircle cx='64' cy='64' r='5'/%3E%3C/g%3E%3C/svg%3E"));
+        }
+        .batik-ceplok {
+            background-image: var(--bg-pattern-ceplok, url("data:image/svg+xml,%3Csvg width='76' height='76' viewBox='0 0 76 76' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%230369A1' stroke-opacity='0.055' stroke-width='1.15'%3E%3Crect x='14' y='14' width='48' height='48' rx='14' transform='rotate(45 38 38)'/%3E%3Ccircle cx='38' cy='38' r='12'/%3E%3Ccircle cx='38' cy='38' r='4'/%3E%3Ccircle cx='38' cy='16' r='2.5'/%3E%3Ccircle cx='38' cy='60' r='2.5'/%3E%3Ccircle cx='16' cy='38' r='2.5'/%3E%3Ccircle cx='60' cy='38' r='2.5'/%3E%3C/g%3E%3C/svg%3E"));
+        }
+        .batik-sidomukti {
+            background-image: var(--bg-pattern-sidomukti, url("data:image/svg+xml,%3Csvg width='84' height='84' viewBox='0 0 84 84' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23B45309' stroke-opacity='0.055' stroke-width='1.15'%3E%3Cpath d='M42 4 L80 42 L42 80 L4 42 Z'/%3E%3Cpath d='M42 16 L68 42 L42 68 L16 42 Z'/%3E%3Ccircle cx='42' cy='42' r='7'/%3E%3Cpath d='M42 26 V32 M42 52 V58 M26 42 H32 M52 42 H58'/%3E%3Ccircle cx='0' cy='42' r='6'/%3E%3Ccircle cx='84' cy='42' r='6'/%3E%3Ccircle cx='42' cy='0' r='6'/%3E%3Ccircle cx='42' cy='84' r='6'/%3E%3C/g%3E%3C/svg%3E"));
+        }
     </style>
 </head>
 <body class="batik-kawung text-slate-800 antialiased selection:bg-turq-200 selection:text-navy-900 flex flex-col min-h-screen">
@@ -243,34 +255,34 @@
                     </div>
 
                     <!-- Ringkasan Statistik Langsung -->
-                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-10 pt-8 border-t border-white/20">
-                        <div class="bg-white/10 backdrop-blur-xs rounded-2xl p-4 flex items-center gap-4 border border-white/15">
-                            <div class="w-12 h-12 rounded-xl bg-skybrand-500/25 text-sky-200 flex items-center justify-center shrink-0">
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-10 pt-8 border-t border-white/15">
+                        <div class="bg-white/10 backdrop-blur-xs rounded-2xl p-4 flex items-center gap-4 border border-white/10">
+                            <div class="w-12 h-12 rounded-xl bg-skybrand-500/20 text-sky-300 flex items-center justify-center shrink-0">
                                 <i data-lucide="users" class="w-6 h-6"></i>
                             </div>
                             <div>
                                 <p class="text-2xl sm:text-3xl font-display font-extrabold text-white" id="stat-home-teachers">0</p>
-                                <p class="text-xs sm:text-sm text-slate-200">Guru SD Tergabung</p>
+                                <p class="text-xs sm:text-sm text-slate-300">Guru SD Tergabung</p>
                             </div>
                         </div>
 
-                        <div class="bg-white/10 backdrop-blur-xs rounded-2xl p-4 flex items-center gap-4 border border-white/15">
-                            <div class="w-12 h-12 rounded-xl bg-turq-500/25 text-turq-200 flex items-center justify-center shrink-0">
+                        <div class="bg-white/10 backdrop-blur-xs rounded-2xl p-4 flex items-center gap-4 border border-white/10">
+                            <div class="w-12 h-12 rounded-xl bg-turq-500/20 text-turq-300 flex items-center justify-center shrink-0">
                                 <i data-lucide="school" class="w-6 h-6"></i>
                             </div>
                             <div>
                                 <p class="text-2xl sm:text-3xl font-display font-extrabold text-white">6 Kelas</p>
-                                <p class="text-xs sm:text-sm text-slate-200">Ruang Kolaborasi Kelas 1–6</p>
+                                <p class="text-xs sm:text-sm text-slate-300">Ruang Kolaborasi Kelas 1–6</p>
                             </div>
                         </div>
 
-                        <div class="bg-white/10 backdrop-blur-xs rounded-2xl p-4 flex items-center gap-4 border border-white/15">
-                            <div class="w-12 h-12 rounded-xl bg-amber-500/25 text-amber-200 flex items-center justify-center shrink-0">
+                        <div class="bg-white/10 backdrop-blur-xs rounded-2xl p-4 flex items-center gap-4 border border-white/10">
+                            <div class="w-12 h-12 rounded-xl bg-amber-500/20 text-amber-300 flex items-center justify-center shrink-0">
                                 <i data-lucide="folder-check" class="w-6 h-6"></i>
                             </div>
                             <div>
                                 <p class="text-2xl sm:text-3xl font-display font-extrabold text-white" id="stat-home-works">0</p>
-                                <p class="text-xs sm:text-sm text-slate-200">Karya & Perangkat Terpublikasi</p>
+                                <p class="text-xs sm:text-sm text-slate-300">Karya & Perangkat Terpublikasi</p>
                             </div>
                         </div>
                     </div>
@@ -1140,48 +1152,17 @@
                 kemerdekaan: {
                     name: 'Merah Putih Kemerdekaan (HUT RI)',
                     desc: 'Nuansa Merah Putih tegas khas Hari Kemerdekaan RI dengan motif Bintang Garuda & Pita Bendera.',
-                    swatches: ['#991B1B', '#DC2626', '#FFFFFF'],
+                    swatches: ['#7F1D1D', '#DC2626', '#F59E0B'],
                     vars: {
-                        '--color-primary-800': '#B91C1C',
-                        '--color-primary-900': '#991B1B',
-                        '--color-primary-950': '#7F1D1D',
+                        '--color-primary-800': '#991B1B',
+                        '--color-primary-900': '#7F1D1D',
+                        '--color-primary-950': '#450A0A',
                         '--color-secondary-50': '#FEF2F2',
                         '--color-secondary-100': '#FEE2E2',
                         '--color-secondary-500': '#EF4444',
                         '--color-secondary-600': '#DC2626',
                         '--color-secondary-700': '#B91C1C',
                         '--color-secondary-900': '#7F1D1D',
-                        '--color-accent-50': '#FFF1F2',
-                        '--color-accent-100': '#FFE4E6',
-                        '--color-accent-200': '#FECDD3',
-                        '--color-accent-300': '#FDA4AF',
-                        '--color-accent-400': '#FB7185',
-                        '--color-accent-500': '#E11D48',
-                        '--color-accent-600': '#BE123C',
-                        '--color-accent-700': '#9F1239',
-                        '--color-accent-800': '#881337',
-                        '--bg-page-color': '#FFFDFD',
-                        '--bg-pattern-kawung': 'url("data:image/svg+xml,%3Csvg width=\'80\' height=\'80\' viewBox=\'0 0 80 80\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' stroke=\'%23DC2626\' stroke-opacity=\'0.065\' stroke-width=\'1.2\'%3E%3Cpolygon points=\'40,10 46,28 65,28 50,39 55,57 40,46 25,57 30,39 15,28 34,28\'/%3E%3Ccircle cx=\'40\' cy=\'35\' r=\'24\' stroke-dasharray=\'4 4\'/%3E%3Cpath d=\'M0 0 L14 14 M80 0 L66 14 M0 80 L14 66 M80 80 L66 66\'/%3E%3C/g%3E%3C/svg%3E")',
-                        '--bg-pattern-parang': 'url("data:image/svg+xml,%3Csvg width=\'84\' height=\'84\' viewBox=\'0 0 84 84\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' stroke=\'%23B91C1C\' stroke-opacity=\'0.06\' stroke-width=\'1.3\'%3E%3Cpath d=\'-10 22 Q 11 6, 32 22 T 74 22 T 116 22\'/%3E%3Cpath d=\'-10 30 Q 11 14, 32 30 T 74 30 T 116 30\' stroke-dasharray=\'6 4\'/%3E%3Cpath d=\'-10 62 Q 11 46, 32 62 T 74 62 T 116 62\'/%3E%3Cpolygon points=\'21,44 23,49 28,49 24,52 25,57 21,54 17,57 18,52 14,49 19,49\'/%3E%3Cpolygon points=\'63,44 65,49 70,49 66,52 67,57 63,54 59,57 60,52 56,49 61,49\'/%3E%3C/g%3E%3C/svg%3E")',
-                        '--bg-pattern-truntum': 'url("data:image/svg+xml,%3Csvg width=\'76\' height=\'76\' viewBox=\'0 0 76 76\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' stroke=\'%23DC2626\' stroke-opacity=\'0.065\' stroke-width=\'1.2\'%3E%3Cpath d=\'M38 12 V22 M38 54 V64 M12 38 H22 M54 38 H64 M20 20 L27 27 M49 49 L56 56 M56 20 L49 27 M27 49 L20 56\'/%3E%3Cpolygon points=\'38,27 41,34 48,34 42,39 44,46 38,42 32,46 34,39 28,34 35,34\'/%3E%3Ccircle cx=\'0\' cy=\'0\' r=\'6\'/%3E%3Ccircle cx=\'76\' cy=\'0\' r=\'6\'/%3E%3Ccircle cx=\'0\' cy=\'76\' r=\'6\'/%3E%3Ccircle cx=\'76\' cy=\'76\' r=\'6\'/%3E%3C/g%3E%3C/svg%3E")',
-                        '--bg-pattern-ceplok': 'url("data:image/svg+xml,%3Csvg width=\'80\' height=\'80\' viewBox=\'0 0 80 80\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' stroke=\'%23991B1B\' stroke-opacity=\'0.06\' stroke-width=\'1.2\'%3E%3Cpath d=\'M24 14 H56 L50 40 L56 66 H24 L30 40 Z\'/%3E%3Cline x1=\'27\' y1=\'40\' x2=\'53\' y2=\'40\'/%3E%3Cpolygon points=\'40,22 42,27 47,27 43,30 44,35 40,32 36,35 37,30 33,27 38,27\'/%3E%3C/g%3E%3C/svg%3E")',
-                        '--bg-pattern-sidomukti': 'url("data:image/svg+xml,%3Csvg width=\'88\' height=\'88\' viewBox=\'0 0 88 88\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' stroke=\'%23B91C1C\' stroke-opacity=\'0.06\' stroke-width=\'1.25\'%3E%3Cpolygon points=\'44,6 78,25 78,63 44,82 10,63 10,25\'/%3E%3Cpolygon points=\'44,24 49,38 64,38 52,47 56,61 44,52 32,61 36,47 24,38 39,38\'/%3E%3C/g%3E%3C/svg%3E")'
-                    }
-                },
-                lebaran: {
-                    name: 'Idul Fitri / Lebaran Mubarak',
-                    desc: 'Nuansa Hijau Ketupat & Emas hangat dengan motif Ketupat, Bulan Sabit, Bintang & Lentera.',
-                    swatches: ['#065F46', '#10B981', '#D97706'],
-                    vars: {
-                        '--color-primary-800': '#047857',
-                        '--color-primary-900': '#065F46',
-                        '--color-primary-950': '#022C22',
-                        '--color-secondary-50': '#ECFDF5',
-                        '--color-secondary-100': '#D1FAE5',
-                        '--color-secondary-500': '#10B981',
-                        '--color-secondary-600': '#059669',
-                        '--color-secondary-700': '#047857',
-                        '--color-secondary-900': '#064E3B',
                         '--color-accent-50': '#FFFBEB',
                         '--color-accent-100': '#FEF3C7',
                         '--color-accent-200': '#FDE68A',
@@ -1191,12 +1172,7 @@
                         '--color-accent-600': '#D97706',
                         '--color-accent-700': '#B45309',
                         '--color-accent-800': '#92400E',
-                        '--bg-page-color': '#FAFDF9',
-                        '--bg-pattern-kawung': 'url("data:image/svg+xml,%3Csvg width=\'88\' height=\'88\' viewBox=\'0 0 88 88\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' stroke=\'%23059669\' stroke-opacity=\'0.065\' stroke-width=\'1.2\'%3E%3Cpolygon points=\'44,12 72,40 44,68 16,40\'/%3E%3Cline x1=\'25\' y1=\'31\' x2=\'53\' y2=\'59\'/%3E%3Cline x1=\'35\' y1=\'21\' x2=\'63\' y2=\'49\'/%3E%3Cline x1=\'53\' y1=\'21\' x2=\'25\' y2=\'49\'/%3E%3Cline x1=\'63\' y1=\'31\' x2=\'35\' y2=\'59\'/%3E%3Cpath d=\'M36 68 L30 82 M44 68 L44 84 M52 68 L58 82\'/%3E%3Cpath d=\'M44 12 C44 6, 50 6, 50 12\'/%3E%3C/g%3E%3C/svg%3E")',
-                        '--bg-pattern-parang': 'url("data:image/svg+xml,%3Csvg width=\'84\' height=\'84\' viewBox=\'0 0 84 84\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' stroke=\'%23D97706\' stroke-opacity=\'0.07\' stroke-width=\'1.2\'%3E%3Cpath d=\'M46 18 A 22 22 0 1 0 64 52 A 17 17 0 1 1 46 18 Z\'/%3E%3Cpolygon points=\'58,24 60,29 65,29 61,32 62,37 58,34 54,37 55,32 51,29 56,29\'/%3E%3Ccircle cx=\'20\' cy=\'22\' r=\'2\'/%3E%3Ccircle cx=\'68\' cy=\'68\' r=\'2\'/%3E%3C/g%3E%3C/svg%3E")',
-                        '--bg-pattern-truntum': 'url("data:image/svg+xml,%3Csvg width=\'80\' height=\'80\' viewBox=\'0 0 80 80\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' stroke=\'%23047857\' stroke-opacity=\'0.065\' stroke-width=\'1.15\'%3E%3Crect x=\'20\' y=\'20\' width=\'40\' height=\'40\'/%3E%3Crect x=\'20\' y=\'20\' width=\'40\' height=\'40\' transform=\'rotate(45 40 40)\'/%3E%3Ccircle cx=\'40\' cy=\'40\' r=\'8\'/%3E%3Ccircle cx=\'40\' cy=\'40\' r=\'2.5\'/%3E%3C/g%3E%3C/svg%3E")',
-                        '--bg-pattern-ceplok': 'url("data:image/svg+xml,%3Csvg width=\'84\' height=\'84\' viewBox=\'0 0 84 84\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' stroke=\'%23059669\' stroke-opacity=\'0.065\' stroke-width=\'1.2\'%3E%3Cline x1=\'42\' y1=\'0\' x2=\'42\' y2=\'16\'/%3E%3Cpolygon points=\'34,16 50,16 56,28 56,54 42,66 28,54 28,28\'/%3E%3Cline x1=\'34\' y1=\'28\' x2=\'34\' y2=\'54\'/%3E%3Cline x1=\'42\' y1=\'28\' x2=\'42\' y2=\'54\'/%3E%3Cline x1=\'50\' y1=\'28\' x2=\'50\' y2=\'54\'/%3E%3Ccircle cx=\'42\' cy=\'73\' r=\'2.5\'/%3E%3C/g%3E%3C/svg%3E")',
-                        '--bg-pattern-sidomukti': 'url("data:image/svg+xml,%3Csvg width=\'88\' height=\'88\' viewBox=\'0 0 88 88\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' stroke=\'%23B45309\' stroke-opacity=\'0.065\' stroke-width=\'1.2\'%3E%3Cpath d=\'M14 68 V44 Q 44 12, 74 44 V68 Z\'/%3E%3Cpath d=\'M44 10 V18 M40 14 H48\'/%3E%3Cpolygon points=\'44,36 56,48 44,60 32,48\'/%3E%3Cline x1=\'38\' y1=\'42\' x2=\'50\' y2=\'54\'/%3E%3Cline x1=\'50\' y1=\'42\' x2=\'38\' y2=\'54\'/%3E%3C/g%3E%3C/svg%3E")'
+                        '--bg-page-color': '#FFFDFD'
                     }
                 },
                 ungu: {
@@ -1261,6 +1237,55 @@
             qnaThreads: [],
             adminWhatsapp: '6281234567890'
         };
+
+        // -------------------------------------------------------------------
+        // CACHE LOKAL PERANGKAT AGAR TIDAK RESET KE PROTOTIPE SAAT REFRESH DI HP
+        // -------------------------------------------------------------------
+        const LOCAL_SNAPSHOT_KEY = 'kkg_kampung_laut_prod_snapshot_v2';
+
+        function saveProductionSnapshot() {
+            try {
+                const payload = {
+                    themeConfig: appState.themeConfig,
+                    classrooms: appState.classrooms,
+                    generators: appState.generators,
+                    categories: appState.categories,
+                    subjects: appState.subjects,
+                    works: appState.works
+                };
+                localStorage.setItem(LOCAL_SNAPSHOT_KEY, JSON.stringify(payload));
+            } catch (e) {}
+        }
+
+        function loadProductionSnapshot() {
+            try {
+                const raw = localStorage.getItem(LOCAL_SNAPSHOT_KEY);
+                if (!raw) return;
+                const saved = JSON.parse(raw);
+                if (saved.themeConfig) {
+                    appState.themeConfig = { ...appState.themeConfig, ...saved.themeConfig };
+                    applyThemePalette(appState.themeConfig.activePalette, true);
+                }
+                if (Array.isArray(saved.classrooms) && saved.classrooms.length > 0) {
+                    appState.classrooms = saved.classrooms;
+                }
+                if (Array.isArray(saved.generators) && saved.generators.length > 0) {
+                    appState.generators = saved.generators;
+                }
+                if (Array.isArray(saved.categories) && saved.categories.length > 0) {
+                    appState.categories = saved.categories;
+                }
+                if (Array.isArray(saved.subjects) && saved.subjects.length > 0) {
+                    appState.subjects = saved.subjects;
+                }
+                if (Array.isArray(saved.works) && saved.works.length > 0) {
+                    appState.works = saved.works;
+                }
+            } catch (e) {}
+        }
+
+        // Pulihkan snapshot produksi sebelum render pertama kali agar tidak berkedip ke prototipe
+        loadProductionSnapshot();
 
         // -------------------------------------------------------------------
         // 2. SINKRONISASI REAL-TIME DENGAN CLOUD FIRESTORE & FIREBASE AUTH
@@ -1329,10 +1354,12 @@
 
             // 2. Pantau Koleksi Karya Guru (works)
             onSnapshot(collection(window.fbDb, 'works'), (snapshot) => {
+                if (snapshot.empty && snapshot.metadata && snapshot.metadata.fromCache) return;
                 const list = [];
                 snapshot.forEach(d => list.push({ id: d.id, ...d.data() }));
                 list.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
                 appState.works = list;
+                saveProductionSnapshot();
                 refreshCurrentView();
             }, (err) => console.error('Firestore works error:', err));
 
@@ -1352,6 +1379,7 @@
                     snapshot.forEach(d => list.push({ id: d.id, ...d.data() }));
                     list.sort((a, b) => a.id.localeCompare(b.id));
                     appState.classrooms = list;
+                    saveProductionSnapshot();
                     refreshCurrentView();
                 }
             });
@@ -1362,6 +1390,7 @@
                     const list = [];
                     snapshot.forEach(d => list.push({ id: d.id, ...d.data() }));
                     appState.generators = list;
+                    saveProductionSnapshot();
                     refreshCurrentView();
                 }
             });
@@ -1380,6 +1409,7 @@
                     if (Array.isArray(cfg.subjects)) {
                         appState.subjects = cfg.subjects.includes('Koding') ? cfg.subjects : [...cfg.subjects, 'Koding'];
                     }
+                    saveProductionSnapshot();
                     refreshCurrentView();
                 }
             });
@@ -2949,12 +2979,84 @@ Topik Utama       : ${topik}
                             <input type="url" id="work-drive-url" placeholder="https://drive.google.com/..." class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm">
                         </div>
                     </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">Upload Gambar Sampul / Thumbnail Karya (Opsional)</label>
+                        <div class="flex items-center gap-3">
+                            <div id="work-thumb-preview-wrap" class="hidden relative w-20 h-14 rounded-xl overflow-hidden border border-slate-200 bg-slate-100 shrink-0">
+                                <img id="work-thumb-preview-img" src="" alt="Pratinjau Thumbnail" class="w-full h-full object-cover">
+                                <button type="button" onclick="clearWorkThumbSelection('work')" title="Hapus Gambar" class="absolute top-1 right-1 w-4 h-4 rounded-full bg-rose-600 text-white flex items-center justify-center text-[10px] leading-none shadow-xs">
+                                    &times;
+                                </button>
+                            </div>
+                            <label class="flex-1 cursor-pointer flex items-center justify-center gap-2 px-3.5 py-2.5 rounded-xl border border-dashed border-slate-300 bg-slate-50/70 hover:bg-skybrand-50/60 hover:border-skybrand-400 text-xs font-semibold text-slate-700 transition">
+                                <i data-lucide="image-plus" class="w-4 h-4 text-turq-600"></i>
+                                <span>Pilih Gambar Sampul dari Perangkat</span>
+                                <input type="file" accept="image/*" onchange="handleWorkThumbUpload(event, 'work')" class="hidden">
+                            </label>
+                        </div>
+                        <input type="hidden" id="work-thumb-url" value="">
+                    </div>
                     <div class="flex justify-end gap-2 pt-2">
                         <button type="button" onclick="closeModal()" class="px-4 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:bg-slate-100">Batal</button>
                         <button type="submit" class="px-5 py-2.5 rounded-xl bg-turq-600 hover:bg-turq-500 text-white text-xs font-bold transition">Kirim untuk Kurasi Admin</button>
                     </div>
                 </form>
             `);
+        }
+
+        function handleWorkThumbUpload(event, prefix = 'work') {
+            const file = event.target.files && event.target.files[0];
+            if (!file) return;
+
+            if (!file.type.startsWith('image/')) {
+                showToast('Harap pilih file gambar (JPG, PNG, atau WebP).', 'error');
+                return;
+            }
+
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const img = new Image();
+                img.onload = function() {
+                    const maxWidth = 800;
+                    let width = img.width;
+                    let height = img.height;
+
+                    if (width > maxWidth) {
+                        height = Math.round((height * maxWidth) / width);
+                        width = maxWidth;
+                    }
+
+                    const canvas = document.createElement('canvas');
+                    canvas.width = width;
+                    canvas.height = height;
+                    const ctx = canvas.getContext('2d');
+                    ctx.drawImage(img, 0, 0, width, height);
+
+                    const compressedDataUrl = canvas.toDataURL('image/jpeg', 0.78);
+                    const hiddenInput = document.getElementById(`${prefix}-thumb-url`);
+                    const previewWrap = document.getElementById(`${prefix}-thumb-preview-wrap`);
+                    const previewImg = document.getElementById(`${prefix}-thumb-preview-img`);
+
+                    if (hiddenInput) hiddenInput.value = compressedDataUrl;
+                    if (previewImg) previewImg.src = compressedDataUrl;
+                    if (previewWrap) previewWrap.classList.remove('hidden');
+
+                    showToast('Gambar sampul karya siap disimpan.', 'info');
+                };
+                img.src = e.target.result;
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function clearWorkThumbSelection(prefix = 'work') {
+            const hiddenInput = document.getElementById(`${prefix}-thumb-url`);
+            const previewWrap = document.getElementById(`${prefix}-thumb-preview-wrap`);
+            const previewImg = document.getElementById(`${prefix}-thumb-preview-img`);
+
+            if (hiddenInput) hiddenInput.value = '';
+            if (previewImg) previewImg.src = '';
+            if (previewWrap) previewWrap.classList.add('hidden');
+            showToast('Gambar sampul karya dihapus.', 'info');
         }
 
         async function submitNewWork(e) {
@@ -2966,6 +3068,7 @@ Topik Utama       : ${topik}
             const summary = document.getElementById('work-desc').value.trim();
             const webUrl = document.getElementById('work-web-url').value.trim();
             const downloadUrl = document.getElementById('work-drive-url').value.trim();
+            const thumbnailUrl = document.getElementById('work-thumb-url')?.value.trim() || '';
 
             if (!webUrl && !downloadUrl) {
                 showToast('Harap sertakan minimal satu tautan (Link Web atau Link Google Drive).', 'error');
@@ -2981,6 +3084,7 @@ Topik Utama       : ${topik}
                 summary,
                 webUrl,
                 downloadUrl,
+                thumbnailUrl,
                 authorId: appState.firebaseUser ? appState.firebaseUser.uid : 'anon',
                 author: isAutoApproved ? 'Admin KKG Kampung Laut' : appState.teacherProfile.name,
                 school: isAutoApproved ? 'Pengurus KKG' : appState.teacherProfile.school,
@@ -3002,6 +3106,283 @@ Topik Utama       : ${topik}
 
             closeModal();
             showToast(isAutoApproved ? 'Karya langsung dipublikasikan!' : 'Karya berhasil dikirim dan menunggu persetujuan Admin KKG.', 'success');
+            refreshCurrentView();
+        }
+
+        function openEditTeacherWorkModal(workId) {
+            const work = appState.works.find(w => w.id === workId);
+            if (!work) return;
+
+            const safeTitle = (work.title || '').replace(/"/g, '&quot;');
+            const safeWebUrl = (work.webUrl || '').replace(/"/g, '&quot;');
+            const safeDriveUrl = (work.downloadUrl || '').replace(/"/g, '&quot;');
+            const safeThumbUrl = work.thumbnailUrl || '';
+
+            openModal(`
+                <div class="flex items-center justify-between mb-4">
+                    <div>
+                        <h3 class="font-display font-bold text-lg text-navy-900">Edit Karya Guru</h3>
+                        <p class="text-xs text-slate-500">Perbarui detail karya, tautan, atau gambar sampul Anda.</p>
+                    </div>
+                    <button onclick="closeModal()" class="p-1.5 text-slate-400 hover:text-slate-700"><i data-lucide="x" class="w-5 h-5"></i></button>
+                </div>
+                <form onsubmit="submitEditTeacherWork(event, '${work.id}')" class="space-y-3.5">
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">Judul Karya / Perangkat Ajar *</label>
+                        <input type="text" id="edit-work-title" required value="${safeTitle}" class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm">
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Jenjang Kelas *</label>
+                            <select id="edit-work-kelas" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm bg-white">
+                                ${['Kelas 1', 'Kelas 2', 'Kelas 3', 'Kelas 4', 'Kelas 5', 'Kelas 6'].map(k =>
+                                    `<option value="${k}" ${work.kelas === k ? 'selected' : ''}>${k}</option>`
+                                ).join('')}
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Kategori *</label>
+                            <select id="edit-work-category" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm bg-white">
+                                ${appState.categories.map(c => `<option value="${c}" ${work.category === c ? 'selected' : ''}>${c}</option>`).join('')}
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Mata Pelajaran *</label>
+                            <select id="edit-work-subject" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm bg-white">
+                                ${appState.subjects.map(s => `<option value="${s}" ${work.mapel === s ? 'selected' : ''}>${s}</option>`).join('')}
+                            </select>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">Deskripsi Singkat Karya *</label>
+                        <textarea id="edit-work-desc" rows="3" required class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm">${work.summary || ''}</textarea>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Link Web / Media Interaktif (Opsional)</label>
+                            <input type="url" id="edit-work-web-url" value="${safeWebUrl}" placeholder="https://..." class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Link Google Drive Unduhan (Opsional)</label>
+                            <input type="url" id="edit-work-drive-url" value="${safeDriveUrl}" placeholder="https://drive.google.com/..." class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">Upload Gambar Sampul / Thumbnail Karya (Opsional)</label>
+                        <div class="flex items-center gap-3">
+                            <div id="edit-work-thumb-preview-wrap" class="${safeThumbUrl ? '' : 'hidden'} relative w-20 h-14 rounded-xl overflow-hidden border border-slate-200 bg-slate-100 shrink-0">
+                                <img id="edit-work-thumb-preview-img" src="${safeThumbUrl}" alt="Pratinjau Thumbnail" class="w-full h-full object-cover">
+                                <button type="button" onclick="clearWorkThumbSelection('edit-work')" title="Hapus Gambar" class="absolute top-1 right-1 w-4 h-4 rounded-full bg-rose-600 text-white flex items-center justify-center text-[10px] leading-none shadow-xs">
+                                    &times;
+                                </button>
+                            </div>
+                            <label class="flex-1 cursor-pointer flex items-center justify-center gap-2 px-3.5 py-2.5 rounded-xl border border-dashed border-slate-300 bg-slate-50/70 hover:bg-skybrand-50/60 hover:border-skybrand-400 text-xs font-semibold text-slate-700 transition">
+                                <i data-lucide="image-plus" class="w-4 h-4 text-turq-600"></i>
+                                <span>Ganti / Pilih Gambar Sampul</span>
+                                <input type="file" accept="image/*" onchange="handleWorkThumbUpload(event, 'edit-work')" class="hidden">
+                            </label>
+                        </div>
+                        <input type="hidden" id="edit-work-thumb-url" value="${safeThumbUrl}">
+                    </div>
+                    <div class="flex justify-end gap-2 pt-2">
+                        <button type="button" onclick="closeModal()" class="px-4 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:bg-slate-100">Batal</button>
+                        <button type="submit" class="px-5 py-2.5 rounded-xl bg-navy-900 hover:bg-turq-600 text-white text-xs font-bold transition">Simpan Perubahan</button>
+                    </div>
+                </form>
+            `);
+        }
+
+        async function submitEditTeacherWork(e, workId) {
+            e.preventDefault();
+            const title = document.getElementById('edit-work-title').value.trim();
+            const kelas = document.getElementById('edit-work-kelas').value;
+            const category = document.getElementById('edit-work-category').value;
+            const mapel = document.getElementById('edit-work-subject').value;
+            const summary = document.getElementById('edit-work-desc').value.trim();
+            const webUrl = document.getElementById('edit-work-web-url').value.trim();
+            const downloadUrl = document.getElementById('edit-work-drive-url').value.trim();
+            const thumbnailUrl = document.getElementById('edit-work-thumb-url')?.value.trim() || '';
+
+            if (!webUrl && !downloadUrl) {
+                showToast('Harap sertakan minimal satu tautan (Link Web atau Link Google Drive).', 'error');
+                return;
+            }
+
+            const existingWork = appState.works.find(w => w.id === workId);
+            if (!existingWork) return;
+
+            if (existingWork.status === 'approved') {
+                const revisionPayload = {
+                    originalWorkId: workId,
+                    title,
+                    kelas,
+                    category,
+                    mapel,
+                    summary,
+                    webUrl,
+                    downloadUrl,
+                    thumbnailUrl,
+                    authorId: existingWork.authorId || (appState.firebaseUser ? appState.firebaseUser.uid : 'anon'),
+                    author: existingWork.author || appState.teacherProfile.name,
+                    school: existingWork.school || appState.teacherProfile.school,
+                    authorEmail: existingWork.authorEmail || appState.teacherProfile.email,
+                    submittedAt: Date.now()
+                };
+
+                const existingRev = appState.workRevisions.find(r => r.originalWorkId === workId);
+                if (window.fbDb && window.fbTools) {
+                    const { doc, setDoc, collection, addDoc } = window.fbTools;
+                    if (existingRev) {
+                        await setDoc(doc(window.fbDb, 'work_revisions', existingRev.id), revisionPayload, { merge: true });
+                    } else {
+                        await addDoc(collection(window.fbDb, 'work_revisions'), revisionPayload);
+                    }
+                }
+
+                if (existingRev) {
+                    const revIdx = appState.workRevisions.findIndex(r => r.id === existingRev.id);
+                    if (revIdx !== -1) appState.workRevisions[revIdx] = { id: existingRev.id, ...revisionPayload };
+                } else {
+                    appState.workRevisions.unshift({ id: 'rev-' + Date.now(), ...revisionPayload });
+                }
+
+                await logTeacherActivity(`Mengajukan revisi untuk karya "${title}"`);
+                closeModal();
+                showToast('Perubahan karya dikirim dan berstatus Menunggu Persetujuan Revisi Admin!', 'success');
+                refreshCurrentView();
+                return;
+            }
+
+            if (window.fbDb && window.fbTools) {
+                const { doc, updateDoc } = window.fbTools;
+                await updateDoc(doc(window.fbDb, 'works', workId), {
+                    title,
+                    kelas,
+                    category,
+                    mapel,
+                    summary,
+                    webUrl,
+                    downloadUrl,
+                    thumbnailUrl,
+                    updatedAt: Date.now()
+                });
+            }
+
+            const idx = appState.works.findIndex(w => w.id === workId);
+            if (idx !== -1) {
+                appState.works[idx] = {
+                    ...appState.works[idx],
+                    title,
+                    kelas,
+                    category,
+                    mapel,
+                    summary,
+                    webUrl,
+                    downloadUrl,
+                    thumbnailUrl
+                };
+                saveProductionSnapshot();
+            }
+
+            await logTeacherActivity(`Memperbarui karya "${title}"`);
+            closeModal();
+            showToast('Perubahan karya berhasil disimpan!', 'success');
+            refreshCurrentView();
+        }
+
+        function confirmWithdrawAdminWork(workId) {
+            if (appState.currentUserRole !== 'admin') return;
+            const work = appState.works.find(w => w.id === workId);
+            if (!work || work.status !== 'approved') return;
+
+            openModal(`
+                <div class="flex items-center justify-between mb-3">
+                    <h3 class="font-display font-bold text-lg text-navy-900">Tarik Karya dari Galeri?</h3>
+                    <button onclick="closeModal()" class="p-1.5 rounded-lg text-slate-400 hover:bg-slate-100"><i data-lucide="x" class="w-5 h-5"></i></button>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-5">
+                    Karya <strong>"${work.title}"</strong> oleh <strong>${work.author}</strong> akan ditarik dari tampilan publik Galeri Karya dan statusnya otomatis kembali menjadi <strong>Menunggu Persetujuan Admin</strong>.
+                </p>
+                <div class="flex items-center justify-end gap-2.5">
+                    <button type="button" onclick="closeModal()" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs sm:text-sm font-semibold transition">
+                        Batal
+                    </button>
+                    <button type="button" onclick="executeWithdrawAdminWork('${work.id}')" class="px-4 py-2.5 rounded-xl bg-amber-600 hover:bg-amber-500 text-white text-xs sm:text-sm font-semibold transition">
+                        Ya, Tarik dari Galeri
+                    </button>
+                </div>
+            `);
+        }
+
+        async function executeWithdrawAdminWork(workId) {
+            if (appState.currentUserRole !== 'admin') return;
+            const work = appState.works.find(w => w.id === workId);
+            if (!work) return;
+
+            if (window.fbDb && window.fbTools) {
+                const { doc, updateDoc } = window.fbTools;
+                await updateDoc(doc(window.fbDb, 'works', workId), {
+                    status: 'pending',
+                    withdrawnAt: Date.now()
+                });
+            }
+
+            const idx = appState.works.findIndex(w => w.id === workId);
+            if (idx !== -1) {
+                appState.works[idx].status = 'pending';
+                saveProductionSnapshot();
+            }
+
+            closeModal();
+            showToast('Karya berhasil ditarik dari Galeri. Status kembali menjadi Menunggu Persetujuan Admin.', 'info');
+            refreshCurrentView();
+        }
+
+        function confirmDeleteTeacherWork(workId) {
+            const work = appState.works.find(w => w.id === workId);
+            if (!work) return;
+            if (work.status === 'approved') {
+                showToast('Karya yang sudah terpublikasi tidak dapat dihapus.', 'info');
+                return;
+            }
+
+            openModal(`
+                <div class="flex items-center justify-between mb-3">
+                    <h3 class="font-display font-bold text-lg text-navy-900">Hapus Karya Ini?</h3>
+                    <button onclick="closeModal()" class="p-1.5 rounded-lg text-slate-400 hover:bg-slate-100"><i data-lucide="x" class="w-5 h-5"></i></button>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-5">
+                    Anda yakin ingin menghapus karya <strong>"${work.title}"</strong>? Tindakan ini akan menghapus karya secara permanen dari galeri dan dashboard Anda.
+                </p>
+                <div class="flex items-center justify-end gap-2.5">
+                    <button type="button" onclick="closeModal()" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs sm:text-sm font-semibold transition">
+                        Batal
+                    </button>
+                    <button type="button" onclick="executeDeleteTeacherWork('${work.id}')" class="px-4 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white text-xs sm:text-sm font-semibold transition">
+                        Ya, Hapus Karya
+                    </button>
+                </div>
+            `);
+        }
+
+        async function executeDeleteTeacherWork(workId) {
+            const work = appState.works.find(w => w.id === workId);
+            if (work && work.status === 'approved') {
+                closeModal();
+                showToast('Karya yang sudah disetujui tidak dapat dihapus.', 'info');
+                return;
+            }
+            const title = work ? work.title : 'Karya';
+
+            if (window.fbDb && window.fbTools) {
+                const { doc, deleteDoc } = window.fbTools;
+                await deleteDoc(doc(window.fbDb, 'works', workId));
+            }
+            appState.works = appState.works.filter(w => w.id !== workId);
+            saveProductionSnapshot();
+            await logTeacherActivity(`Menghapus karya "${title}"`);
+            closeModal();
+            showToast('Karya berhasil dihapus.', 'info');
             refreshCurrentView();
         }
 
@@ -3031,22 +3412,52 @@ Topik Utama       : ${topik}
                         ${myWorks.length === 0
                             ? `<p class="text-xs sm:text-sm text-slate-500 py-6 text-center">Anda belum mengunggah karya apa pun. Klik tombol "Unggah Karya Baru" untuk mulai berbagi.</p>`
                             : `<div class="space-y-3">
-                                ${myWorks.map(w => `
+                                ${myWorks.map(w => {
+                                    const hasPendingRevision = appState.workRevisions.some(r => r.originalWorkId === w.id);
+                                    return `
                                     <div class="p-4 rounded-2xl border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                                        <div>
-                                            <div class="flex items-center gap-2 mb-1">
-                                                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold ${w.status === 'approved' ? 'bg-emerald-50 text-emerald-700' : 'bg-amber-50 text-amber-700'}">
-                                                    ${w.status === 'approved' ? 'Terpublikasi' : 'Menunggu Kurasi Admin'}
-                                                </span>
-                                                <span class="text-xs text-slate-500">${w.kelas} • ${w.category}</span>
+                                        <div class="flex items-start gap-3 min-w-0">
+                                            ${w.thumbnailUrl
+                                                ? `<img src="${w.thumbnailUrl}" alt="${w.title}" class="w-16 h-12 rounded-xl object-cover border border-slate-200 shrink-0">`
+                                                : `<div class="w-16 h-12 rounded-xl bg-skybrand-50 text-skybrand-600 flex items-center justify-center shrink-0"><i data-lucide="file-text" class="w-5 h-5"></i></div>`
+                                            }
+                                            <div class="min-w-0">
+                                                <div class="flex flex-wrap items-center gap-2 mb-1">
+                                                    <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold ${w.status === 'approved' ? 'bg-emerald-50 text-emerald-700' : 'bg-amber-50 text-amber-700'}">
+                                                        ${w.status === 'approved' ? 'Terpublikasi' : 'Menunggu Kurasi Admin'}
+                                                    </span>
+                                                    ${hasPendingRevision ? `
+                                                        <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-indigo-50 text-indigo-700 border border-indigo-200">
+                                                            Menunggu Persetujuan Revisi
+                                                        </span>
+                                                    ` : ''}
+                                                    <span class="text-xs text-slate-500">${w.kelas} • ${w.category}</span>
+                                                </div>
+                                                <h3 class="font-display font-bold text-sm sm:text-base text-navy-900 truncate">${w.title}</h3>
                                             </div>
-                                            <h3 class="font-display font-bold text-sm sm:text-base text-navy-900">${w.title}</h3>
                                         </div>
-                                        <div class="flex items-center gap-2">
-                                            <button onclick="openWorkDetailModal('${w.id}', false)" class="px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-navy-900 hover:text-white text-xs font-semibold transition">Lihat</button>
+                                        <div class="flex flex-wrap items-center gap-2 shrink-0">
+                                            <button onclick="openWorkDetailModal('${w.id}', false)" class="px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-navy-900 hover:text-white text-xs font-semibold transition inline-flex items-center gap-1">
+                                                <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+                                                <span>Lihat</span>
+                                            </button>
+                                            <button onclick="openEditTeacherWorkModal('${w.id}')" class="px-3 py-1.5 rounded-xl bg-amber-50 hover:bg-amber-500 text-amber-800 hover:text-white border border-amber-200 text-xs font-semibold transition inline-flex items-center gap-1">
+                                                <i data-lucide="pencil" class="w-3.5 h-3.5"></i>
+                                                <span>Edit</span>
+                                            </button>
+                                            ${w.status === 'approved'
+                                                ? `<button type="button" disabled title="Tombol hapus nonaktif karena karya sudah terpublikasi" class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-400 border border-slate-200 text-xs font-semibold cursor-not-allowed opacity-60 inline-flex items-center gap-1">
+                                                    <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+                                                    <span>Hapus</span>
+                                                   </button>`
+                                                : `<button type="button" onclick="confirmDeleteTeacherWork('${w.id}')" class="px-3 py-1.5 rounded-xl bg-rose-50 hover:bg-rose-600 text-rose-600 hover:text-white border border-rose-200 text-xs font-semibold transition inline-flex items-center gap-1">
+                                                    <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+                                                    <span>Hapus</span>
+                                                   </button>`
+                                            }
                                         </div>
                                     </div>
-                                `).join('')}
+                                `;}).join('')}
                             </div>`
                         }
                     </div>
@@ -3087,13 +3498,15 @@ Topik Utama       : ${topik}
 
             const activeTab = appState.adminTab || 'kurasi';
             const pendingWorks = appState.works.filter(w => w.status !== 'approved');
+            const pendingRevisions = appState.workRevisions || [];
+            const totalPendingCount = pendingWorks.length + pendingRevisions.length;
             const approvedWorks = appState.works.filter(w => w.status === 'approved');
             const activeTeachers = appState.teachersList.filter(t => t.role !== 'admin');
             const now = Date.now();
             const onlineTeachersCount = activeTeachers.filter(t => t.lastActiveAt && (now - t.lastActiveAt) < 180000).length;
 
             const tabs = [
-                { id: 'kurasi', label: `Kurasi Karya (${pendingWorks.length})`, icon: 'check-circle-2' },
+                { id: 'kurasi', label: `Kurasi Karya (${totalPendingCount})`, icon: 'check-circle-2' },
                 { id: 'karya', label: `Karya Terbit (${approvedWorks.length})`, icon: 'library' },
                 { id: 'guru', label: `Guru & Aktivitas (${onlineTeachersCount} Online)`, icon: 'users' },
                 { id: 'kelas', label: 'Kode Ruang Kelas', icon: 'key-round' },
@@ -3105,27 +3518,52 @@ Topik Utama       : ${topik}
 
             if (activeTab === 'kurasi') {
                 tabBodyHTML = `
-                    <div class="bg-white rounded-3xl p-6 border border-slate-200/80 shadow-xs">
-                        <h2 class="font-display font-bold text-lg text-navy-900 mb-4">Antrean Kurasi Karya Guru (${pendingWorks.length})</h2>
-                        ${pendingWorks.length === 0
-                            ? `<p class="text-xs sm:text-sm text-slate-500 py-6 text-center">Semua karya guru sudah ditinjau. Tidak ada antrean baru.</p>`
-                            : `<div class="space-y-3">
-                                ${pendingWorks.map(w => `
-                                    <div class="p-4 rounded-2xl bg-amber-50/50 border border-amber-200 flex flex-col md:flex-row md:items-center justify-between gap-4">
-                                        <div>
-                                            <span class="text-[11px] font-bold text-amber-800">${w.kelas} • ${w.category} • ${w.mapel}</span>
-                                            <h3 class="font-display font-bold text-base text-navy-900">${w.title}</h3>
-                                            <p class="text-xs text-slate-600">Oleh: ${w.author} (${w.school})</p>
+                    <div class="space-y-6">
+                        <div class="bg-white rounded-3xl p-6 border border-slate-200/80 shadow-xs">
+                            <h2 class="font-display font-bold text-lg text-navy-900 mb-4">Antrean Kurasi Karya Baru (${pendingWorks.length})</h2>
+                            ${pendingWorks.length === 0
+                                ? `<p class="text-xs sm:text-sm text-slate-500 py-4 text-center">Tidak ada antrean karya baru yang menunggu persetujuan.</p>`
+                                : `<div class="space-y-3">
+                                    ${pendingWorks.map(w => `
+                                        <div class="p-4 rounded-2xl bg-amber-50/50 border border-amber-200 flex flex-col md:flex-row md:items-center justify-between gap-4">
+                                            <div>
+                                                <span class="text-[11px] font-bold text-amber-800">${w.kelas} • ${w.category} • ${w.mapel}</span>
+                                                <h3 class="font-display font-bold text-base text-navy-900">${w.title}</h3>
+                                                <p class="text-xs text-slate-600">Oleh: ${w.author} (${w.school})</p>
+                                            </div>
+                                            <div class="flex flex-wrap items-center gap-2 shrink-0">
+                                                <button onclick="openWorkDetailModal('${w.id}', true)" class="px-3 py-2 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-slate-700 hover:bg-slate-100">Pratinjau</button>
+                                                <button onclick="approveWork('${w.id}')" class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold">Setujui & Terbitkan</button>
+                                                <button onclick="deleteWorkById('${w.id}')" class="px-3 py-2 rounded-xl bg-rose-100 hover:bg-rose-600 text-rose-700 hover:text-white text-xs font-semibold">Tolak/Hapus</button>
+                                            </div>
                                         </div>
-                                        <div class="flex flex-wrap items-center gap-2 shrink-0">
-                                            <button onclick="openWorkDetailModal('${w.id}', true)" class="px-3 py-2 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-slate-700 hover:bg-slate-100">Pratinjau</button>
-                                            <button onclick="approveWork('${w.id}')" class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold">Setujui & Terbitkan</button>
-                                            <button onclick="deleteWorkById('${w.id}')" class="px-3 py-2 rounded-xl bg-rose-100 hover:bg-rose-600 text-rose-700 hover:text-white text-xs font-semibold">Tolak/Hapus</button>
+                                    `).join('')}
+                                </div>`
+                            }
+                        </div>
+
+                        <div class="bg-white rounded-3xl p-6 border border-slate-200/80 shadow-xs">
+                            <h2 class="font-display font-bold text-lg text-navy-900 mb-4">Antrean Persetujuan Revisi Karya (${pendingRevisions.length})</h2>
+                            ${pendingRevisions.length === 0
+                                ? `<p class="text-xs sm:text-sm text-slate-500 py-4 text-center">Tidak ada usulan revisi karya yang menunggu persetujuan.</p>`
+                                : `<div class="space-y-3">
+                                    ${pendingRevisions.map(rev => `
+                                        <div class="p-4 rounded-2xl bg-indigo-50/60 border border-indigo-200 flex flex-col md:flex-row md:items-center justify-between gap-4">
+                                            <div>
+                                                <span class="text-[11px] font-bold text-indigo-800">Usulan Revisi • ${rev.kelas} • ${rev.category} • ${rev.mapel}</span>
+                                                <h3 class="font-display font-bold text-base text-navy-900">${rev.title}</h3>
+                                                <p class="text-xs text-slate-600">Oleh: ${rev.author} (${rev.school})</p>
+                                            </div>
+                                            <div class="flex flex-wrap items-center gap-2 shrink-0">
+                                                <button onclick="openWorkDetailModal('${rev.id}', true, true)" class="px-3 py-2 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-slate-700 hover:bg-slate-100">Pratinjau Revisi</button>
+                                                <button onclick="approveWorkRevision('${rev.id}')" class="px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold">Setujui Revisi</button>
+                                                <button onclick="rejectWorkRevision('${rev.id}')" class="px-3 py-2 rounded-xl bg-rose-100 hover:bg-rose-600 text-rose-700 hover:text-white text-xs font-semibold">Tolak Revisi</button>
+                                            </div>
                                         </div>
-                                    </div>
-                                `).join('')}
-                            </div>`
-                        }
+                                    `).join('')}
+                                </div>`
+                            }
+                        </div>
                     </div>
                 `;
             } else if (activeTab === 'karya') {
@@ -3136,14 +3574,24 @@ Topik Utama       : ${topik}
                             ? `<p class="text-xs text-slate-500 py-6 text-center">Belum ada karya terpublikasi.</p>`
                             : `<div class="space-y-2.5">
                                 ${approvedWorks.map(w => `
-                                    <div class="p-3.5 rounded-2xl border border-slate-200 flex items-center justify-between gap-3">
+                                    <div class="p-3.5 rounded-2xl border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                                         <div class="min-w-0">
                                             <p class="font-bold text-sm text-navy-900 truncate">${w.title}</p>
                                             <p class="text-xs text-slate-500">${w.author} • ${w.kelas} • ${w.category}</p>
                                         </div>
-                                        <div class="flex items-center gap-2 shrink-0">
-                                            <button onclick="openWorkDetailModal('${w.id}', true)" class="px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-navy-900 hover:text-white text-xs font-semibold transition">Lihat</button>
-                                            <button onclick="deleteWorkById('${w.id}')" class="px-3 py-1.5 rounded-xl bg-rose-50 hover:bg-rose-600 text-rose-600 hover:text-white text-xs font-semibold transition">Hapus</button>
+                                        <div class="flex flex-wrap items-center gap-2 shrink-0">
+                                            <button onclick="openWorkDetailModal('${w.id}', true)" class="px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-navy-900 hover:text-white text-xs font-semibold transition inline-flex items-center gap-1">
+                                                <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+                                                <span>Lihat</span>
+                                            </button>
+                                            <button onclick="confirmWithdrawAdminWork('${w.id}')" class="px-3 py-1.5 rounded-xl bg-amber-50 hover:bg-amber-600 text-amber-800 hover:text-white border border-amber-200 text-xs font-semibold transition inline-flex items-center gap-1">
+                                                <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
+                                                <span>Tarik dari Galeri</span>
+                                            </button>
+                                            <button onclick="deleteWorkById('${w.id}')" class="px-3 py-1.5 rounded-xl bg-rose-50 hover:bg-rose-600 text-rose-600 hover:text-white border border-rose-200 text-xs font-semibold transition inline-flex items-center gap-1">
+                                                <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+                                                <span>Hapus</span>
+                                            </button>
                                         </div>
                                     </div>
                                 `).join('')}
@@ -3221,22 +3669,39 @@ Topik Utama       : ${topik}
             } else if (activeTab === 'generator') {
                 tabBodyHTML = `
                     <div class="bg-white rounded-3xl p-6 border border-slate-200/80 shadow-xs space-y-5">
-                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                             <div>
-                                <h2 class="font-display font-bold text-lg text-navy-900">Kelola Modul & Tautan Generator</h2>
-                                <p class="text-xs text-slate-500">Hubungkan kartu generator ke Web App eksternal / Gemini Gem atau gunakan mode internal portal.</p>
+                                <h2 class="font-display font-bold text-lg text-navy-900">Kelola Modul & Tautan Generator (${appState.generators.length})</h2>
+                                <p class="text-xs text-slate-500">Tambah generator baru, atau hubungkan kartu generator yang ada ke Web App eksternal / Gemini Gem.</p>
                             </div>
+                            <button onclick="openAddGeneratorModal()" class="px-4 py-2.5 rounded-xl bg-turq-600 hover:bg-turq-500 text-white text-xs sm:text-sm font-bold flex items-center gap-2 self-start sm:self-auto shadow-xs transition">
+                                <i data-lucide="plus-circle" class="w-4 h-4"></i>
+                                <span>Tambah Generator Baru</span>
+                            </button>
                         </div>
                         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                             ${appState.generators.map(g => `
                                 <div class="p-4 rounded-2xl border border-slate-200 bg-slate-50/70 space-y-3">
-                                    <div class="flex items-center justify-between">
+                                    <div class="flex items-center justify-between gap-2">
                                         <span class="px-2.5 py-0.5 rounded-full bg-navy-900 text-white text-[11px] font-bold">${g.badge}</span>
-                                        <span class="text-xs font-semibold text-turq-700">${g.mode === 'external' && g.externalUrl ? 'Tautan Eksternal' : 'Mode Internal'}</span>
+                                        <div class="flex items-center gap-2">
+                                            <span class="text-xs font-semibold text-turq-700">${g.mode === 'external' && g.externalUrl ? 'Tautan Eksternal' : 'Mode Internal'}</span>
+                                            <button type="button" onclick="confirmDeleteGenerator('${g.id}')" title="Hapus Generator" class="p-1.5 rounded-lg bg-rose-50 hover:bg-rose-600 text-rose-600 hover:text-white border border-rose-200 transition">
+                                                <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+                                            </button>
+                                        </div>
                                     </div>
                                     <div>
                                         <label class="block text-[11px] font-bold text-slate-600 mb-1">Nama Generator</label>
                                         <input type="text" id="gen-name-${g.id}" value="${g.name}" class="w-full px-3 py-1.5 rounded-xl border border-slate-200 text-xs font-semibold bg-white">
+                                    </div>
+                                    <div>
+                                        <label class="block text-[11px] font-bold text-slate-600 mb-1">Subjudul Singkat</label>
+                                        <input type="text" id="gen-sub-${g.id}" value="${g.subtitle || ''}" class="w-full px-3 py-1.5 rounded-xl border border-slate-200 text-xs bg-white">
+                                    </div>
+                                    <div>
+                                        <label class="block text-[11px] font-bold text-slate-600 mb-1">Deskripsi Modul</label>
+                                        <textarea id="gen-desc-${g.id}" rows="2" class="w-full px-3 py-1.5 rounded-xl border border-slate-200 text-xs bg-white">${g.description || ''}</textarea>
                                     </div>
                                     <div>
                                         <label class="block text-[11px] font-bold text-slate-600 mb-1">URL Web App / Gemini Gem (Kosongkan untuk Mode Internal)</label>
@@ -3280,30 +3745,43 @@ Topik Utama       : ${topik}
                                         <div onclick="selectAndSaveThemePalette('${key}')" class="cursor-pointer rounded-2xl p-4 border-2 transition ${isSelected ? 'border-navy-900 bg-skybrand-50/50 shadow-sm' : 'border-slate-200 hover:border-slate-300 bg-white'}">
                                             <div class="flex items-center justify-between mb-3">
                                                 <div class="flex items-center gap-1.5">
-                                                    ${pal.swatches.map(hex => `<span class="w-5 h-5 rounded-full border border-slate-300 shadow-2xs" style="background:${hex}"></span>`).join('')}
+                                                    ${(pal.swatches || []).map(hex => `<span class="w-4 h-4 rounded-full border border-black/10" style="background-color: ${hex}"></span>`).join('')}
                                                 </div>
                                                 ${isSelected ? `<span class="px-2 py-0.5 rounded-full bg-navy-900 text-white text-[10px] font-bold">Aktif</span>` : ''}
                                             </div>
                                             <h3 class="font-display font-bold text-sm text-navy-900">${pal.name}</h3>
-                                            <p class="text-[11px] text-slate-500 mt-1 line-clamp-2 leading-relaxed">${pal.desc}</p>
+                                            <p class="text-[11px] text-slate-500 mt-1 leading-relaxed">${pal.desc}</p>
                                         </div>
                                     `;
                                 }).join('')}
                             </div>
                         </div>
 
-                        <!-- Pengaturan Foto Kartu Hero Beranda -->
+                        <!-- Pengaturan Foto Kartu Hero Beranda (Langsung Pilih Gambar) -->
                         <div class="bg-white rounded-3xl p-6 border border-slate-200/80 shadow-xs">
                             <h2 class="font-display font-bold text-lg text-navy-900 mb-1">Foto & Keterangan Kartu Hero Beranda</h2>
-                            <p class="text-xs text-slate-500 mb-4">Ganti ilustrasi bawaan di sebelah kanan Beranda dengan foto kegiatan KKG Kampung Laut.</p>
+                            <p class="text-xs text-slate-500 mb-4">Pilih file gambar langsung dari perangkat untuk mengganti ilustrasi bawaan di sebelah kanan Beranda.</p>
                             <form onsubmit="saveHeroSettings(event)" class="grid grid-cols-1 md:grid-cols-2 gap-4">
                                 <div>
-                                    <label class="block text-xs font-semibold text-slate-700 mb-1">URL Foto Kartu Hero (Kosongkan untuk Ilustrasi SVG)</label>
-                                    <input type="url" id="admin-hero-card-url" value="${appState.themeConfig.heroImageUrl || ''}" placeholder="https://..." class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-xs">
+                                    <label class="block text-xs font-semibold text-slate-700 mb-1">Pilih Foto Kartu Hero (Kosongkan untuk Ilustrasi SVG)</label>
+                                    <div class="flex items-center gap-3">
+                                        <div id="admin-hero-preview-wrap" class="${appState.themeConfig.heroImageUrl ? '' : 'hidden'} relative w-20 h-14 rounded-xl overflow-hidden border border-slate-200 bg-slate-100 shrink-0">
+                                            <img id="admin-hero-preview-img" src="${appState.themeConfig.heroImageUrl || ''}" alt="Pratinjau Hero" class="w-full h-full object-cover">
+                                            <button type="button" onclick="clearHeroImageSelection()" title="Hapus Foto" class="absolute top-1 right-1 w-4 h-4 rounded-full bg-rose-600 text-white flex items-center justify-center text-[10px] leading-none shadow-xs">
+                                                &times;
+                                            </button>
+                                        </div>
+                                        <label class="flex-1 cursor-pointer flex items-center justify-center gap-2 px-3.5 py-2.5 rounded-xl border border-dashed border-slate-300 bg-slate-50/70 hover:bg-skybrand-50/60 hover:border-skybrand-400 text-xs font-semibold text-slate-700 transition">
+                                            <i data-lucide="image-plus" class="w-4 h-4 text-turq-600"></i>
+                                            <span>Pilih Gambar dari Perangkat</span>
+                                            <input type="file" accept="image/*" onchange="handleHeroImageUpload(event)" class="hidden">
+                                        </label>
+                                    </div>
+                                    <input type="hidden" id="admin-hero-card-url" value="${appState.themeConfig.heroImageUrl || ''}">
                                 </div>
                                 <div>
                                     <label class="block text-xs font-semibold text-slate-700 mb-1">Teks Keterangan Foto Hero</label>
-                                    <input type="text" id="admin-hero-card-caption" value="${appState.themeConfig.heroImageCaption || 'Kolaborasi Pendidik SD KKG Kampung Laut'}" class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-xs">
+                                    <input type="text" id="admin-hero-card-caption" value="${appState.themeConfig.heroImageCaption || 'Kolaborasi Pendidik SD KKG Kampung Laut'}" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs">
                                 </div>
                                 <div class="md:col-span-2 flex justify-end">
                                     <button type="submit" class="px-5 py-2.5 rounded-xl bg-navy-900 hover:bg-turq-600 text-white text-xs font-bold transition">Simpan Pengaturan Tampilan</button>
@@ -3343,6 +3821,7 @@ Topik Utama       : ${topik}
 
         async function selectAndSaveThemePalette(paletteKey) {
             applyThemePalette(paletteKey, false);
+            saveProductionSnapshot();
             if (window.fbDb && window.fbTools) {
                 const { doc, setDoc } = window.fbTools;
                 await setDoc(doc(window.fbDb, 'settings', 'appConfig'), {
@@ -3425,6 +3904,8 @@ Topik Utama       : ${topik}
 
         async function saveGeneratorConfig(genId) {
             const nameVal = document.getElementById(`gen-name-${genId}`)?.value.trim();
+            const subVal = document.getElementById(`gen-sub-${genId}`)?.value.trim();
+            const descVal = document.getElementById(`gen-desc-${genId}`)?.value.trim();
             const urlVal = document.getElementById(`gen-url-${genId}`)?.value.trim();
             const thumbVal = document.getElementById(`gen-thumb-${genId}`)?.value.trim();
             if (!nameVal) return;
@@ -3433,6 +3914,8 @@ Topik Utama       : ${topik}
             const updatedData = {
                 ...baseGen,
                 name: nameVal,
+                subtitle: subVal !== undefined ? subVal : (baseGen.subtitle || ''),
+                description: descVal !== undefined ? descVal : (baseGen.description || ''),
                 externalUrl: urlVal,
                 thumbnailUrl: thumbVal,
                 mode: urlVal ? 'external' : 'internal'
@@ -3442,7 +3925,158 @@ Topik Utama       : ${topik}
                 const { doc, setDoc } = window.fbTools;
                 await setDoc(doc(window.fbDb, 'generators', genId), updatedData, { merge: true });
             }
+            const idx = appState.generators.findIndex(g => g.id === genId);
+            if (idx !== -1) appState.generators[idx] = updatedData;
+            saveProductionSnapshot();
             showToast(`Pengaturan ${nameVal} berhasil disimpan!`, 'success');
+        }
+
+        function openAddGeneratorModal() {
+            const nextLetter = String.fromCharCode(65 + appState.generators.length);
+            const defaultBadge = `Modul ${nextLetter}`;
+
+            openModal(`
+                <div class="flex items-center justify-between mb-4">
+                    <div>
+                        <h3 class="font-display font-bold text-lg text-navy-900">Tambah Modul Generator Baru</h3>
+                        <p class="text-xs text-slate-500">Tambahkan alat bantu pembelajaran baru untuk guru anggota KKG.</p>
+                    </div>
+                    <button onclick="closeModal()" class="p-1.5 text-slate-400 hover:text-slate-700"><i data-lucide="x" class="w-5 h-5"></i></button>
+                </div>
+                <form onsubmit="submitNewGenerator(event)" class="space-y-3.5">
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Label Badge *</label>
+                            <input type="text" id="new-gen-badge" required value="${defaultBadge}" placeholder="Modul E" class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm">
+                        </div>
+                        <div class="sm:col-span-2">
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Nama Generator *</label>
+                            <input type="text" id="new-gen-name" required placeholder="Contoh: Generator Asesmen & Kuis" class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm">
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Subjudul Singkat *</label>
+                            <input type="text" id="new-gen-subtitle" required placeholder="Contoh: Penyusun Soal HOTS & Rubrik" class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Tema Warna Kartu</label>
+                            <select id="new-gen-color" class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm bg-white">
+                                <option value="sky">Biru Samudra (Sky)</option>
+                                <option value="turq">Hijau Toska (Turquoise)</option>
+                                <option value="indigo">Biru Indigo (Indigo)</option>
+                                <option value="amber">Kuning Emas (Amber)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">Deskripsi Fungsi Generator *</label>
+                        <textarea id="new-gen-desc" rows="2" required placeholder="Jelaskan kegunaan modul generator ini bagi guru..." class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm"></textarea>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">URL Web App / Gemini Gem (Kosongkan jika Mode Internal)</label>
+                        <input type="url" id="new-gen-url" placeholder="https://gemini.google.com/gem/... atau https://..." class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">Upload Gambar Sampul Kartu (Opsional)</label>
+                        <div class="flex items-center gap-3">
+                            <div id="new-gen-thumb-preview-wrap" class="hidden relative w-20 h-14 rounded-xl overflow-hidden border border-slate-200 bg-slate-100 shrink-0">
+                                <img id="new-gen-thumb-preview-img" src="" alt="Pratinjau Sampul" class="w-full h-full object-cover">
+                                <button type="button" onclick="clearWorkThumbSelection('new-gen')" title="Hapus Gambar" class="absolute top-1 right-1 w-4 h-4 rounded-full bg-rose-600 text-white flex items-center justify-center text-[10px] leading-none shadow-xs">
+                                    &times;
+                                </button>
+                            </div>
+                            <label class="flex-1 cursor-pointer flex items-center justify-center gap-2 px-3.5 py-2.5 rounded-xl border border-dashed border-slate-300 bg-slate-50/70 hover:bg-skybrand-50/60 hover:border-skybrand-400 text-xs font-semibold text-slate-700 transition">
+                                <i data-lucide="image-plus" class="w-4 h-4 text-turq-600"></i>
+                                <span>Pilih Gambar Sampul dari Perangkat</span>
+                                <input type="file" accept="image/*" onchange="handleWorkThumbUpload(event, 'new-gen')" class="hidden">
+                            </label>
+                        </div>
+                        <input type="hidden" id="new-gen-thumb-url" value="">
+                    </div>
+                    <div class="flex justify-end gap-2 pt-2">
+                        <button type="button" onclick="closeModal()" class="px-4 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:bg-slate-100">Batal</button>
+                        <button type="submit" class="px-5 py-2.5 rounded-xl bg-turq-600 hover:bg-turq-500 text-white text-xs font-bold transition">Simpan & Tambahkan</button>
+                    </div>
+                </form>
+            `);
+        }
+
+        async function submitNewGenerator(e) {
+            e.preventDefault();
+            const badge = document.getElementById('new-gen-badge').value.trim() || 'Modul Baru';
+            const name = document.getElementById('new-gen-name').value.trim();
+            const subtitle = document.getElementById('new-gen-subtitle').value.trim();
+            const color = document.getElementById('new-gen-color').value || 'sky';
+            const description = document.getElementById('new-gen-desc').value.trim();
+            const externalUrl = document.getElementById('new-gen-url').value.trim();
+            const thumbnailUrl = document.getElementById('new-gen-thumb-url')?.value.trim() || '';
+
+            if (!name) return;
+
+            const newId = 'gen-' + Date.now();
+            const newGen = {
+                id: newId,
+                badge,
+                name,
+                subtitle,
+                description,
+                icon: 'sparkles',
+                color,
+                mode: externalUrl ? 'external' : 'internal',
+                externalUrl,
+                thumbnailUrl
+            };
+
+            if (window.fbDb && window.fbTools) {
+                const { doc, setDoc } = window.fbTools;
+                await setDoc(doc(window.fbDb, 'generators', newId), newGen);
+            }
+
+            appState.generators.push(newGen);
+            saveProductionSnapshot();
+            closeModal();
+            showToast(`Generator "${name}" berhasil ditambahkan!`, 'success');
+            renderAdminDashboard();
+        }
+
+        function confirmDeleteGenerator(genId) {
+            const gen = appState.generators.find(g => g.id === genId);
+            if (!gen) return;
+
+            openModal(`
+                <div class="flex items-center justify-between mb-3">
+                    <h3 class="font-display font-bold text-lg text-navy-900">Hapus Modul Generator?</h3>
+                    <button onclick="closeModal()" class="p-1.5 rounded-lg text-slate-400 hover:bg-slate-100"><i data-lucide="x" class="w-5 h-5"></i></button>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-5">
+                    Anda yakin ingin menghapus <strong>"${gen.name}"</strong>? Modul ini akan dihapus dari Beranda, Ruang Kelas, dan Laboratorium Generator.
+                </p>
+                <div class="flex items-center justify-end gap-2.5">
+                    <button type="button" onclick="closeModal()" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs sm:text-sm font-semibold transition">
+                        Batal
+                    </button>
+                    <button type="button" onclick="executeDeleteGenerator('${gen.id}')" class="px-4 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white text-xs sm:text-sm font-semibold transition">
+                        Ya, Hapus Generator
+                    </button>
+                </div>
+            `);
+        }
+
+        async function executeDeleteGenerator(genId) {
+            const gen = appState.generators.find(g => g.id === genId);
+            const genName = gen ? gen.name : 'Generator';
+
+            if (window.fbDb && window.fbTools) {
+                const { doc, deleteDoc } = window.fbTools;
+                await deleteDoc(doc(window.fbDb, 'generators', genId));
+            }
+
+            appState.generators = appState.generators.filter(g => g.id !== genId);
+            saveProductionSnapshot();
+            closeModal();
+            showToast(`Generator "${genName}" berhasil dihapus.`, 'info');
+            renderAdminDashboard();
         }
 
         async function approveWork(workId) {
@@ -3455,11 +4089,109 @@ Topik Utama       : ${topik}
             showToast('Karya berhasil disetujui dan diterbitkan ke Galeri!', 'success');
         }
 
+        async function approveWorkRevision(revisionId) {
+            const rev = appState.workRevisions.find(r => r.id === revisionId);
+            if (!rev) return;
+
+            const updatedFields = {
+                title: rev.title,
+                kelas: rev.kelas,
+                category: rev.category,
+                mapel: rev.mapel,
+                summary: rev.summary,
+                webUrl: rev.webUrl || '',
+                downloadUrl: rev.downloadUrl || '',
+                thumbnailUrl: rev.thumbnailUrl || '',
+                updatedAt: Date.now()
+            };
+
+            if (window.fbDb && window.fbTools) {
+                const { doc, updateDoc, deleteDoc } = window.fbTools;
+                await updateDoc(doc(window.fbDb, 'works', rev.originalWorkId), updatedFields);
+                await deleteDoc(doc(window.fbDb, 'work_revisions', revisionId));
+            }
+
+            const workIdx = appState.works.findIndex(w => w.id === rev.originalWorkId);
+            if (workIdx !== -1) {
+                appState.works[workIdx] = { ...appState.works[workIdx], ...updatedFields };
+                saveProductionSnapshot();
+            }
+            appState.workRevisions = appState.workRevisions.filter(r => r.id !== revisionId);
+
+            showToast('Revisi karya disetujui dan pembaruan telah diterapkan di Galeri!', 'success');
+            refreshCurrentView();
+        }
+
+        async function rejectWorkRevision(revisionId) {
+            if (window.fbDb && window.fbTools) {
+                const { doc, deleteDoc } = window.fbTools;
+                await deleteDoc(doc(window.fbDb, 'work_revisions', revisionId));
+            }
+            appState.workRevisions = appState.workRevisions.filter(r => r.id !== revisionId);
+            showToast('Usulan revisi ditolak. Versi karya sebelumnya tetap dipertahankan.', 'info');
+            refreshCurrentView();
+        }
+
         async function deleteWorkById(workId) {
             if (!window.fbDb || !window.fbTools) return;
             const { doc, deleteDoc } = window.fbTools;
             await deleteDoc(doc(window.fbDb, 'works', workId));
             showToast('Karya telah dihapus.', 'info');
+        }
+
+        function handleHeroImageUpload(event) {
+            const file = event.target.files && event.target.files[0];
+            if (!file) return;
+
+            if (!file.type.startsWith('image/')) {
+                showToast('Harap pilih file gambar (JPG, PNG, atau WebP).', 'error');
+                return;
+            }
+
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const img = new Image();
+                img.onload = function() {
+                    const maxWidth = 960;
+                    let width = img.width;
+                    let height = img.height;
+
+                    if (width > maxWidth) {
+                        height = Math.round((height * maxWidth) / width);
+                        width = maxWidth;
+                    }
+
+                    const canvas = document.createElement('canvas');
+                    canvas.width = width;
+                    canvas.height = height;
+                    const ctx = canvas.getContext('2d');
+                    ctx.drawImage(img, 0, 0, width, height);
+
+                    const compressedDataUrl = canvas.toDataURL('image/jpeg', 0.8);
+                    const hiddenInput = document.getElementById('admin-hero-card-url');
+                    const previewWrap = document.getElementById('admin-hero-preview-wrap');
+                    const previewImg = document.getElementById('admin-hero-preview-img');
+
+                    if (hiddenInput) hiddenInput.value = compressedDataUrl;
+                    if (previewImg) previewImg.src = compressedDataUrl;
+                    if (previewWrap) previewWrap.classList.remove('hidden');
+
+                    showToast('Foto hero siap diterapkan. Klik "Simpan Pengaturan Tampilan".', 'info');
+                };
+                img.src = e.target.result;
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function clearHeroImageSelection() {
+            const hiddenInput = document.getElementById('admin-hero-card-url');
+            const previewWrap = document.getElementById('admin-hero-preview-wrap');
+            const previewImg = document.getElementById('admin-hero-preview-img');
+
+            if (hiddenInput) hiddenInput.value = '';
+            if (previewImg) previewImg.src = '';
+            if (previewWrap) previewWrap.classList.add('hidden');
+            showToast('Foto hero dikosongkan (kembali ke ilustrasi SVG). Klik "Simpan Pengaturan Tampilan".', 'info');
         }
 
         async function saveHeroSettings(e) {
@@ -3468,6 +4200,7 @@ Topik Utama       : ${topik}
             const cardCaption = document.getElementById('admin-hero-card-caption')?.value.trim() || 'Kolaborasi Pendidik SD KKG Kampung Laut';
             appState.themeConfig.heroImageUrl = cardUrl;
             appState.themeConfig.heroImageCaption = cardCaption;
+            saveProductionSnapshot();
 
             if (window.fbDb && window.fbTools) {
                 const { doc, setDoc } = window.fbTools;
