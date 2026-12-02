@@ -1003,15 +1003,7 @@
             const downloadUrl = getDriveDirectDownloadUrl(rawUrl);
             const cleanName = (title || 'Karya-KKG').replace(/[^a-zA-Z0-9-_ ]/g, '').trim() || 'Karya-KKG';
 
-            let hiddenFrame = document.getElementById('hidden-download-iframe');
-            if (!hiddenFrame) {
-                hiddenFrame = document.createElement('iframe');
-                hiddenFrame.id = 'hidden-download-iframe';
-                hiddenFrame.style.display = 'none';
-                document.body.appendChild(hiddenFrame);
-            }
-            hiddenFrame.src = downloadUrl;
-
+            
             const link = document.createElement('a');
             link.href = downloadUrl;
             link.setAttribute('download', cleanName);
