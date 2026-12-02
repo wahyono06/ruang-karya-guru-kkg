@@ -493,10 +493,10 @@
                 </button>
             </div>
 
-            <!-- Bar Pencarian & Filter -->
+            <!-- Bar Pencarian, Filter & Urutkan Karya -->
             <div class="bg-white rounded-3xl p-4 sm:p-5 border border-slate-200/80 shadow-xs mb-8">
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-3">
-                    <div class="lg:col-span-5 relative">
+                    <div class="lg:col-span-4 relative">
                         <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
                         <input type="text" id="filter-search" oninput="renderGallery()" placeholder="Cari judul karya, nama guru, atau sekolah..." class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-skybrand-500">
                     </div>
@@ -511,7 +511,7 @@
                             <option value="Kelas 6">Kelas 6</option>
                         </select>
                     </div>
-                    <div class="lg:col-span-3">
+                    <div class="lg:col-span-2">
                         <select id="filter-kategori" onchange="renderGallery()" class="w-full px-3 py-2.5 rounded-xl border border-slate-200 text-sm text-slate-700 focus:outline-none focus:border-skybrand-500 bg-white">
                             <option value="all">Semua Kategori</option>
                         </select>
@@ -519,6 +519,14 @@
                     <div class="lg:col-span-2">
                         <select id="filter-mapel" onchange="renderGallery()" class="w-full px-3 py-2.5 rounded-xl border border-slate-200 text-sm text-slate-700 focus:outline-none focus:border-skybrand-500 bg-white">
                             <option value="all">Semua Mapel</option>
+                        </select>
+                    </div>
+                    <div class="lg:col-span-2">
+                        <select id="filter-sort" onchange="renderGallery()" title="Urutkan tampilan karya" class="w-full px-3 py-2.5 rounded-xl border border-skybrand-200 text-sm font-semibold text-navy-900 focus:outline-none focus:border-skybrand-500 bg-skybrand-50/60">
+                            <option value="newest">Urut: Terbaru</option>
+                            <option value="downloads">Paling Banyak Diunduh</option>
+                            <option value="views">Paling Banyak Dilihat</option>
+                            <option value="likes">Paling Banyak Disukai</option>
                         </select>
                     </div>
                 </div>
@@ -936,7 +944,7 @@
         }
 
         // -------------------------------------------------------------------
-        // UTILITAS LINK WEB LANGSUNG & LINK UNDUHAN GOOGLE DRIVE
+        // UTILITAS LINK WEB LANGSUNG, UNDUHAN GOOGLE DRIVE, SHARE WA & EXCEL
         // -------------------------------------------------------------------
         function extractGoogleDriveId(url) {
             if (!url) return null;
@@ -1003,7 +1011,6 @@
             const downloadUrl = getDriveDirectDownloadUrl(rawUrl);
             const cleanName = (title || 'Karya-KKG').replace(/[^a-zA-Z0-9-_ ]/g, '').trim() || 'Karya-KKG';
 
-            
             const link = document.createElement('a');
             link.href = downloadUrl;
             link.setAttribute('download', cleanName);
@@ -1014,6 +1021,146 @@
 
             showToast(`Memulai unduhan langsung "${cleanName}"...`, 'success');
             refreshCurrentView();
+        }
+
+        function shareWorkToWhatsApp(workId) {
+            const work = appState.works.find(w => w.id === workId);
+            if (!work) return;
+
+            const portalUrl = 'https://wahyono06.github.io/ruang-karya-guru-kkg/';
+            const rawLink = (work.webUrl || work.downloadUrl || portalUrl).trim();
+            const safeLink = encodeURI(decodeURI(rawLink));
+
+            const lines = [
+                'Rekomendasi Perangkat Ajar - Ruang Karya Guru KKG Kampung Laut',
+                '',
+                `Judul: ${work.title || '-'}`,
+                `Jenjang / Mapel: ${work.kelas || '-'} | ${work.mapel || '-'} (${work.category || '-'})`,
+                `Penyusun: ${work.author || '-'} (${work.school || 'KKG Kampung Laut'})`,
+                `Ringkasan: ${work.summary || '-'}`,
+                '',
+                `Akses Karya: ${safeLink}`,
+                `Portal KKG: ${portalUrl}`
+            ];
+
+            const message = lines.join('\n');
+            const waUrl = 'https://api.whatsapp.com/send?text=' + encodeURIComponent(message);
+            window.open(waUrl, '_blank', 'noopener,noreferrer');
+            showToast('Membuka WhatsApp untuk membagikan karya...', 'success');
+        }
+
+        function escapeHtmlCell(val) {
+            return String(val ?? '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;');
+        }
+
+        function exportAdminDataToCSV(type = 'works') {
+            let reportTitle = '';
+            let headers = [];
+            let dataRows = [];
+            let filename = '';
+
+            if (type === 'works') {
+                const approved = appState.works.filter(w => w.status === 'approved');
+                if (approved.length === 0) {
+                    showToast('Belum ada data karya terpublikasi untuk diekspor.', 'info');
+                    return;
+                }
+                reportTitle = 'REKAPITULASI KARYA TERPUBLIKASI — RUANG KARYA GURU KKG KAMPUNG LAUT';
+                headers = ['No', 'Judul Karya', 'Jenjang Kelas', 'Kategori', 'Mata Pelajaran', 'Nama Penyusun', 'Asal Sekolah', 'Tanggal Terbit', 'Dilihat', 'Diunduh', 'Suka', 'Link Web', 'Link Unduhan'];
+                approved.forEach((w, idx) => {
+                    dataRows.push([
+                        idx + 1,
+                        w.title || '',
+                        w.kelas || '',
+                        w.category || '',
+                        w.mapel || '',
+                        w.author || '',
+                        w.school || '',
+                        w.date || '',
+                        w.views || 0,
+                        w.downloads || 0,
+                        w.likes || 0,
+                        w.webUrl || '-',
+                        w.downloadUrl || '-'
+                    ]);
+                });
+                filename = `Rekap_Karya_Terpublikasi_KKG_${new Date().toISOString().slice(0, 10)}.xls`;
+            } else {
+                const teachers = appState.teachersList.filter(t => t.role !== 'admin');
+                if (teachers.length === 0) {
+                    showToast('Belum ada data guru terdaftar untuk diekspor.', 'info');
+                    return;
+                }
+                reportTitle = 'REKAPITULASI KEAKTIFAN GURU ANGGOTA — KKG KAMPUNG LAUT';
+                headers = ['No', 'Nama Lengkap Guru', 'Asal Sekolah', 'Kelas Diampu', 'Jumlah Karya Terbit', 'Aktivitas Terakhir', 'Waktu Aktif Terakhir'];
+                teachers.forEach((t, idx) => {
+                    const worksCount = appState.works.filter(w => w.status === 'approved' && (w.authorId === t.id || w.author === t.name)).length;
+                    const lastTime = t.lastActiveAt
+                        ? `${formatTimeShort(t.lastActiveAt)}, ${new Date(t.lastActiveAt).toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' })}`
+                        : 'Belum tercatat';
+                    dataRows.push([
+                        idx + 1,
+                        t.name || '',
+                        t.school || '',
+                        t.kelas || '',
+                        worksCount,
+                        t.lastActivity || '',
+                        lastTime
+                    ]);
+                });
+                filename = `Rekap_Guru_Aktif_KKG_${new Date().toISOString().slice(0, 10)}.xls`;
+            }
+
+            const exportDate = new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' });
+            const tableHeaderHtml = headers.map(h =>
+                `<th style="background-color:#0B1F3A;color:#FFFFFF;font-weight:bold;border:1px solid #94A3B8;padding:8px 10px;text-align:center;vertical-align:middle;">${escapeHtmlCell(h)}</th>`
+            ).join('');
+
+            const tableBodyHtml = dataRows.map((row, rIdx) => {
+                const bg = rIdx % 2 === 1 ? '#F8FAFC' : '#FFFFFF';
+                const cells = row.map((cell, cIdx) => {
+                    const isCenter = cIdx === 0 || (type === 'works' && (cIdx === 2 || cIdx === 7 || cIdx === 8 || cIdx === 9 || cIdx === 10)) || (type !== 'works' && (cIdx === 3 || cIdx === 4));
+                    return `<td style="background-color:${bg};border:1px solid #CBD5E1;padding:6px 10px;text-align:${isCenter ? 'center' : 'left'};vertical-align:middle;">${escapeHtmlCell(cell)}</td>`;
+                }).join('');
+                return `<tr>${cells}</tr>`;
+            }).join('');
+
+            const excelHtml = `
+                <html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:x="urn:schemas-microsoft-com:office:excel" xmlns="http://www.w3.org/TR/REC-html40">
+                <head>
+                    <meta charset="UTF-8">
+                    <!--[if gte mso 9]><xml><x:ExcelWorkbook><x:ExcelWorksheets><x:ExcelWorksheet><x:Name>Rekap KKG</x:Name><x:WorksheetOptions><x:DisplayGridlines/></x:WorksheetOptions></x:ExcelWorksheet></x:ExcelWorksheets></x:ExcelWorkbook></xml><![endif]-->
+                    <style>
+                        body { font-family: Calibri, Arial, sans-serif; font-size: 11pt; }
+                        table { border-collapse: collapse; width: 100%; }
+                    </style>
+                </head>
+                <body>
+                    <table>
+                        <tr><td colspan="${headers.length}" style="font-size:14pt;font-weight:bold;color:#0B1F3A;padding:6px 2px;">${escapeHtmlCell(reportTitle)}</td></tr>
+                        <tr><td colspan="${headers.length}" style="font-size:10pt;color:#475569;padding:2px 2px 10px 2px;">Dicetak pada: ${escapeHtmlCell(exportDate)} • Portal Resmi KKG Kecamatan Kampung Laut</td></tr>
+                        <thead><tr>${tableHeaderHtml}</tr></thead>
+                        <tbody>${tableBodyHtml}</tbody>
+                    </table>
+                </body>
+                </html>
+            `;
+
+            const blob = new Blob(['\uFEFF' + excelHtml], { type: 'application/vnd.ms-excel;charset=utf-8;' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.setAttribute('download', filename);
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+
+            showToast(`Tabel Excel (${filename}) berhasil diunduh!`, 'success');
         }
 
         function setPasswordVisibility(inputId, isVisible) {
@@ -2115,6 +2262,10 @@
                                     <p class="text-[11px] text-slate-400 truncate">${safeSchool}</p>
                                 </div>
                             </div>
+                            <button onclick="shareWorkToWhatsApp('${work.id}')" title="Bagikan karya ini ke grup WhatsApp" class="h-7 px-2.5 rounded-xl bg-emerald-50 hover:bg-emerald-600 text-emerald-700 hover:text-white border border-emerald-200 text-[11px] font-semibold inline-flex items-center gap-1 shrink-0 transition">
+                                <i data-lucide="share-2" class="w-3 h-3"></i>
+                                <span>Share WA</span>
+                            </button>
                         </div>
 
                         <div class="flex items-center justify-between gap-2 pt-2.5 border-t border-slate-100">
@@ -2531,6 +2682,7 @@
             const kelas = document.getElementById('filter-kelas')?.value || 'all';
             const kategori = document.getElementById('filter-kategori')?.value || 'all';
             const mapel = document.getElementById('filter-mapel')?.value || 'all';
+            const sortBy = document.getElementById('filter-sort')?.value || 'newest';
 
             const filtered = appState.works.filter(w => {
                 if (w.status !== 'approved') return false;
@@ -2542,6 +2694,13 @@
                 const matchKat = kategori === 'all' || w.category === kategori;
                 const matchMapel = mapel === 'all' || w.mapel === mapel;
                 return matchSearch && matchKelas && matchKat && matchMapel;
+            });
+
+            filtered.sort((a, b) => {
+                if (sortBy === 'downloads') return (b.downloads || 0) - (a.downloads || 0) || (b.createdAt || 0) - (a.createdAt || 0);
+                if (sortBy === 'views') return (b.views || 0) - (a.views || 0) || (b.createdAt || 0) - (a.createdAt || 0);
+                if (sortBy === 'likes') return (b.likes || 0) - (a.likes || 0) || (b.createdAt || 0) - (a.createdAt || 0);
+                return (b.approvedAt || b.createdAt || 0) - (a.approvedAt || a.createdAt || 0);
             });
 
             const grid = document.getElementById('gallery-grid');
@@ -2945,6 +3104,12 @@ Topik Utama       : ${topik}
                             <i data-lucide="heart" class="w-4 h-4 ${isLiked ? 'fill-rose-600 text-rose-600' : ''}"></i>
                             <span>${work.likes || 0} Suka</span>
                         </button>
+                        ${!isRevisionPreview ? `
+                            <button onclick="shareWorkToWhatsApp('${work.id}')" class="px-3 py-2 rounded-xl bg-emerald-50 hover:bg-emerald-600 text-emerald-700 hover:text-white border border-emerald-200 text-xs font-semibold flex items-center gap-1.5 transition">
+                                <i data-lucide="share-2" class="w-4 h-4"></i>
+                                <span>Bagikan ke WA</span>
+                            </button>
+                        ` : ''}
                         ${activeQrUrl ? `
                             <button onclick="toggleWorkQrBox('${encodeURIComponent(activeQrUrl)}')" class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-navy-900 text-xs font-semibold flex items-center gap-1.5">
                                 <i data-lucide="qr-code" class="w-4 h-4"></i>
@@ -3693,7 +3858,13 @@ Topik Utama       : ${topik}
             } else if (activeTab === 'karya') {
                 tabBodyHTML = `
                     <div class="bg-white rounded-3xl p-6 border border-slate-200/80 shadow-xs">
-                        <h2 class="font-display font-bold text-lg text-navy-900 mb-4">Karya Terpublikasi (${approvedWorks.length})</h2>
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+                            <h2 class="font-display font-bold text-lg text-navy-900">Karya Terpublikasi (${approvedWorks.length})</h2>
+                            <button onclick="exportAdminDataToCSV('works')" class="px-3.5 py-2 rounded-xl bg-emerald-50 hover:bg-emerald-600 text-emerald-800 hover:text-white border border-emerald-200 text-xs font-bold inline-flex items-center gap-1.5 self-start sm:self-auto transition">
+                                <i data-lucide="file-spreadsheet" class="w-4 h-4"></i>
+                                <span>Ekspor Tabel Excel (.xls)</span>
+                            </button>
+                        </div>
                         ${approvedWorks.length === 0
                             ? `<p class="text-xs text-slate-500 py-6 text-center">Belum ada karya terpublikasi.</p>`
                             : `<div class="space-y-2.5">
@@ -3731,10 +3902,16 @@ Topik Utama       : ${topik}
                                 <h2 class="font-display font-bold text-lg text-navy-900">Aktivitas Terakhir Guru (${activeTeachers.length} Guru • ${onlineTeachersCount} Online)</h2>
                                 <p class="text-xs text-slate-500">Pemantauan otomatis aktivitas dan status kehadiran guru anggota secara real-time.</p>
                             </div>
-                            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold self-start">
-                                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                                Sinkronisasi Live
-                            </span>
+                            <div class="flex flex-wrap items-center gap-2 self-start sm:self-auto">
+                                <button onclick="exportAdminDataToCSV('teachers')" class="px-3.5 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-600 text-emerald-800 hover:text-white border border-emerald-200 text-xs font-bold inline-flex items-center gap-1.5 transition">
+                                    <i data-lucide="file-spreadsheet" class="w-3.5 h-3.5"></i>
+                                    <span>Ekspor Tabel Excel (.xls)</span>
+                                </button>
+                                <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold">
+                                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                                    Sinkronisasi Live
+                                </span>
+                            </div>
                         </div>
                         ${activeTeachers.length === 0
                             ? `<p class="text-xs text-slate-500 py-6 text-center">Belum ada guru yang terdaftar.</p>`
@@ -3742,8 +3919,8 @@ Topik Utama       : ${topik}
                                 ${activeTeachers.map(t => {
                                     const isOnline = t.lastActiveAt && (now - t.lastActiveAt) < 180000;
                                     const lastSeenText = isOnline
-       ? 'Sedang Online'
-       : (t.lastActiveAt ? `Aktif ${formatTimeShort(t.lastActiveAt)}, ${new Date(t.lastActiveAt).toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' })}` : 'Offline');
+                                        ? 'Sedang Online'
+                                        : (t.lastActiveAt ? `Aktif ${formatTimeShort(t.lastActiveAt)}` : 'Offline');
                                     return `
                                         <div class="p-3.5 rounded-2xl border ${isOnline ? 'border-emerald-200 bg-emerald-50/20' : 'border-slate-200'} flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                                             <div class="flex items-start gap-3 min-w-0">
